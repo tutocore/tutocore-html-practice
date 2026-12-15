@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Form practice</title></head>
+<body><main><h1>Study preferences</h1><p>This form demonstrates native validation. It sends no actual registration to a server.</p>
+<form action="#" method="get"><label for="alias">Practice nickname</label><input id="alias" type="text" required maxlength="30">
+<label for="level">Learning level</label><select id="level" required><option value="">Choose a level</option><option>Beginner</option><option>Intermediate</option></select>
+<fieldset><legend>Study format</legend><label><input type="radio" name="format" value="examples" checked> Examples</label><label><input type="radio" name="format" value="exercises"> Exercises</label></fieldset>
+<button type="button" onclick="document.querySelector('form').reportValidity()">Validate fields</button><button type="reset">Reset</button></form></main></body></html>
