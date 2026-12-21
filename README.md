@@ -28,3 +28,9 @@ Validation: HTML structure checked with Python; visual rendering and screen-read
 - [Authoritative reference](https://html.spec.whatwg.org/multipage/)
 
 This educational resource is published by TutoCore. AI assistance was used to prepare the examples; validation details and limitations are stated above.
+
+## Step-by-Step Companion Guides
+
+If you want full explanations, diagrams, and troubleshooting notes alongside these files:
+
+- [HTML5 Complete Masterclass](https://www.tutocore.in/tutorials/html-complete-masterclass?utm_source=github&utm_medium=referral&utm_campaign=learning_resources)
